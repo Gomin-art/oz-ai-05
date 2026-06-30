@@ -1,1 +1,1 @@
-print("rigth")
+print("left")
