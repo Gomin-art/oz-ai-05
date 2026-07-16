@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript 사칙연산 계산기</title>
+    <link rel="stylesheet" href="calculator_style_2.css">
+</head>
+<body>
+    <main class="calculator" aria-label="사칙연산 계산기">
+        <h1>Calculator</h1>
+
+        <input
+            type="text"
+            id="display"
+            value="0"
+            aria-label="계산 결과"
+            readonly
+        >
+
+        <div class="buttons">
+            <button type="button" class="on-off on" onclick="togglePower()">ON/OFF</button>
+            <button type="button" class="clear" onclick="clearDisplay()">C</button>
+            <button type="button" class="operator" onclick="appendOperator('/')">÷</button>
+
+            <button type="button" class="number" onclick="appendNumber('7')">7</button>
+            <button type="button" class="number" onclick="appendNumber('8')">8</button>
+            <button type="button" class="number" onclick="appendNumber('9')">9</button>
+            <button type="button" class="operator" onclick="appendOperator('*')">×</button>
+
+            <button type="button" class="number" onclick="appendNumber('4')">4</button>
+            <button type="button" class="number" onclick="appendNumber('5')">5</button>
+            <button type="button" class="number" onclick="appendNumber('6')">6</button>
+            <button type="button" class="operator" onclick="appendOperator('-')">−</button>
+
+            <button type="button" class="number" onclick="appendNumber('1')">1</button>
+            <button type="button" class="number" onclick="appendNumber('2')">2</button>
+            <button type="button" class="number" onclick="appendNumber('3')">3</button>
+            <button type="button" class="operator" onclick="appendOperator('+')">+</button>
+
+            <button type="button" class="number" onclick="appendNumber('.')">.</button>
+            <button type="button" class="number" onclick="appendNumber('0')">0</button>
+            <button type="button" class="enter" onclick="performCalculate()">=</button>
+        </div>
+    </main>
+
+    <script src="calculator_2.js"></script>
+</body>
+</html>
